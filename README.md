@@ -7,7 +7,7 @@
   <h3>Software Engineer | Full-Stack Developer</h3>
   
   <p>
-    I build seamless <b>Web & Mobile Applications</b>
+    I build seamless <b>Web and Mobile Applications</b>
   </p>
   
 </div>
