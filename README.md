@@ -3,9 +3,6 @@
     src="https://komarev.com/ghpvc/?username=joelorbit&color=93827f&style=flat-square"
     alt="Profile views"
   />
-
-  <br /><br />
-
   <h1>Eyuel Getachew</h1>
 
   <p><strong>Software Engineer · Full-Stack Developer</strong></p>
