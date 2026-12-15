@@ -6,10 +6,6 @@
   <h1>Eyuel Getachew</h1>
 
   <p><strong>Software Engineer · Full-Stack Developer</strong></p>
-
-  <p>Building seamless web and mobile experiences.</p>
-
-  <sub>web · mobile · software</sub>
 </div>
 
 <br />
